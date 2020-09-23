@@ -1,6 +1,4 @@
 # Retrofit Railway Adapter
-![version](https://img.shields.io/badge/version-1.0.0-brightgreen.svg) ![build success](https://img.shields.io/badge/build-success-brightgreen.svg) ![tests success](https://img.shields.io/badge/tests-success-brightgreen.svg)
-
 An Idiomatic way to parse different success and failure responses for implementing Railway Pattern on Retrofit 2
 ## Usage
 ```kotlin
